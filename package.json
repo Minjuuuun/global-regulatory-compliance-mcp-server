@@ -1,0 +1,35 @@
+{
+  "name": "global-regulatory-compliance-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for public regulatory, procurement, charity, facility compliance, medicines, and aircraft registry data via Apify.",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "global-regulatory-compliance-mcp": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test_smoke.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "apify",
+    "regulatory-compliance",
+    "public-records"
+  ],
+  "author": "kdata-works",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Minjuuuun/global-regulatory-compliance-mcp-server.git"
+  },
+  "homepage": "https://apify.com/kdata-works",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
