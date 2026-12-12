@@ -1,6 +1,6 @@
 {
   "name": "global-regulatory-compliance-mcp-server",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Regulatory MCP status only. Data searches are paused.",
   "type": "module",
   "main": "index.js",

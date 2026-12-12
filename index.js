@@ -14,12 +14,38 @@ const PAUSED = new Set([
   "search_eu_ema_medicines",
   "search_us_faa_aircraft"
 ]);
+const PUBLIC_LINKS = {
+  "search_us_federal_register": {
+    "name": "US Federal Register",
+    "url": "https://minjuuuun.github.io/us-federal-regulations-directory/"
+  },
+  "search_au_austender_contracts": {
+    "name": "AusTender",
+    "url": "https://minjuuuun.github.io/australia-tenders-directory/"
+  },
+  "search_au_acnc_charities": {
+    "name": "ACNC charities",
+    "url": "https://minjuuuun.github.io/australia-charities-directory/"
+  },
+  "search_us_epa_echo_facilities": {
+    "name": "EPA ECHO",
+    "url": "https://minjuuuun.github.io/us-epa-facilities-directory/"
+  },
+  "search_eu_ema_medicines": {
+    "name": "European Medicines Agency",
+    "url": "https://minjuuuun.github.io/eu-ema-medicines-directory/"
+  },
+  "search_us_faa_aircraft": {
+    "name": "FAA N-number inquiry",
+    "url": "https://registry.faa.gov/aircraftinquiry/Search/NNumberInquiry"
+  }
+};
 const NOTICE = "Federal Register, AusTender, ACNC, EPA, EMA and FAA searches are paused. This release provides status only. No data queries, credentials or paid runs are available.";
 
 const server = new Server(
   {
     name: "global-regulatory-compliance-mcp-server",
-    version: "1.0.1",
+    version: "1.0.2",
   },
   {
     capabilities: {
@@ -52,6 +78,7 @@ server.setRequestHandler(CallToolRequestSchema, async (request) => {
           provider: "kdata-works",
           status: "paused",
           notice: NOTICE,
+          publicReferences: PUBLIC_LINKS,
           requiresEnv: null,
           tools: [],
         }),
@@ -62,7 +89,7 @@ server.setRequestHandler(CallToolRequestSchema, async (request) => {
   if (PAUSED.has(name)) {
     return {
       isError: true,
-      content: [{ type: "text", text: `This search is paused. Refresh your tool list or call list_regulatory_tools.` }],
+      content: [{ type: "text", text: `This search is paused. Public reference for manual lookup (coverage may vary): ${PUBLIC_LINKS[name].url} . Refresh your tool list or call list_regulatory_tools.` }],
     };
   }
 

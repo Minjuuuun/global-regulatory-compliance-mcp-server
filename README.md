@@ -30,3 +30,14 @@ Run `npm test` to check the status response, tool discovery and rejection of cac
 ## License
 
 MIT
+
+## Public references during the pause
+
+These links open public directories or official registers for manual checks. Coverage and dates vary. The status command returns the same links without sending your search to a third party.
+
+- [US Federal Register](https://minjuuuun.github.io/us-federal-regulations-directory/)
+- [AusTender](https://minjuuuun.github.io/australia-tenders-directory/)
+- [ACNC charities](https://minjuuuun.github.io/australia-charities-directory/)
+- [EPA ECHO](https://minjuuuun.github.io/us-epa-facilities-directory/)
+- [European Medicines Agency](https://minjuuuun.github.io/eu-ema-medicines-directory/)
+- [FAA N-number inquiry](https://registry.faa.gov/aircraftinquiry/Search/NNumberInquiry)
