@@ -1,7 +1,7 @@
 {
   "name": "global-regulatory-compliance-mcp-server",
-  "version": "1.0.0",
-  "description": "MCP server for public regulatory, procurement, charity, facility compliance, medicines, and aircraft registry data via Apify.",
+  "version": "1.0.1",
+  "description": "Regulatory MCP status only. Data searches are paused.",
   "type": "module",
   "main": "index.js",
   "bin": {
